@@ -1,10 +1,10 @@
 # 🤖 LLM Interview Question Bank (English)
 
-![questions](https://img.shields.io/badge/questions-2666-blue) ![chapters](https://img.shields.io/badge/chapters-13-orange) ![subsections](https://img.shields.io/badge/subsections-122-green) ![updated](https://img.shields.io/badge/updated-2026--11--14-purple)
+![questions](https://img.shields.io/badge/questions-2676-blue) ![chapters](https://img.shields.io/badge/chapters-14-orange) ![subsections](https://img.shields.io/badge/subsections-123-green) ![updated](https://img.shields.io/badge/updated-2026--12--08-purple)
 
 <font color="purple"><b>📕 Beautiful PDF Edition</b></font>
 
-> **2,666 LLM interview questions across 13 chapters. Click a subsection below to open its Q&A file.**
+> **2,676 LLM interview questions across 14 chapters. Click a subsection below to open its Q&A file.**
 
 > 
 
@@ -26,7 +26,7 @@ Scan to follow for updates and more LLM content:
 
 ---
 
-## 📖 English Interview Questions (2,666 Questions · Click a Subsection for Q&A)
+## 📖 English Interview Questions (2,676 Questions · Click a Subsection for Q&A)
 
 ### 📊 Chapter Overview
 
@@ -45,6 +45,7 @@ Scan to follow for updates and more LLM content:
 | [Ch. 11](#en-chapter-11) | Cutting-Edge Topics and Comprehensive Design | 200 | 13 |
 | [Ch. 12](#en-chapter-12) | Multimodal Large Models | 177 | 11 |
 | [Ch. 13](#en-chapter-13) | Embedding Model Training | 222 | 8 |
+| [Ch. 14](#en-chapter-14) | Community & Practical Interview Selection | 10 | 1 |
 
 ### English Table of Contents
 
@@ -61,6 +62,7 @@ Scan to follow for updates and more LLM content:
 - [**Chapter 11: Cutting-Edge Topics and Comprehensive Design** (200 questions · 13 subsections)](#en-chapter-11)
 - [**Chapter 12: Multimodal Large Models** (177 questions · 11 subsections)](#en-chapter-12)
 - [**Chapter 13: Embedding Model Training** (222 questions · 8 subsections)](#en-chapter-13)
+- [**Chapter 14: Community & Practical Interview Selection** (10 questions · 1 subsections)](#en-chapter-14)
 
 ---
 
@@ -248,5 +250,11 @@ Scan to follow for updates and more LLM content:
 - 🔲 [13.6 Cross-Modal and Vertical Domain Applications (28 questions)](./answers_en/chapter13_6.md)
 - 🔲 [13.7 Continuous Model Iteration (27 questions)](./answers_en/chapter13_7.md)
 - 🔲 [13.8 Retrieval Engineering Practice (28 questions)](./answers_en/chapter13_8.md)
+
+[⬆️ Back to Top](#english-table-of-contents)
+
+<h2 id="en-chapter-14">Chapter 14: Community & Practical Interview Selection (10 questions)</h2>
+
+- 🔲 [14.1 Mixed Practical Questions (10 questions)](./answers_en/chapter14_1.md)
 
 [⬆️ Back to Top](#english-table-of-contents)
