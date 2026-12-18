@@ -23,6 +23,32 @@
 
 <img src="./assets/headfig.jpg" width="200" />
 
+## 💬 微信交流群 & 知识星球
+
+
+
+扫码加入「算法狗交流群」，一起交流大模型面试与学习：
+
+
+
+<img src="./assets/algo_family.jpg" width="200" />
+
+
+
+加不进群？可以联系我（个人微信）：
+
+
+
+<img src="./assets/dog.jpg" width="200" />
+
+
+
+⭐ 知识星球：「算法狗面试交流」欢迎加入：
+
+
+
+<img src="./assets/stars.png" width="250" />
+
 
 ---
 

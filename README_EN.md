@@ -23,6 +23,32 @@ Scan to follow for updates and more LLM content:
 
 <img src="./assets/headfig.jpg" width="200" />
 
+## 💬 WeChat Group & Knowledge Planet
+
+
+
+Scan to join the WeChat group for LLM interview discussions:
+
+
+
+<img src="./assets/algo_family.jpg" width="200" />
+
+
+
+Can't join the group? Add me on WeChat:
+
+
+
+<img src="./assets/dog.jpg" width="200" />
+
+
+
+⭐ Knowledge Planet: 「算法狗面试交流」:
+
+
+
+<img src="./assets/stars.png" width="250" />
+
 
 ---
 
