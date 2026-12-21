@@ -1,10 +1,10 @@
 # 🤖 LLM Interview Question Bank (English)
 
-![questions](https://img.shields.io/badge/questions-2776-blue) ![chapters](https://img.shields.io/badge/chapters-14-orange) ![subsections](https://img.shields.io/badge/subsections-133-green) ![updated](https://img.shields.io/badge/updated-2026--12--20-purple)
+![questions](https://img.shields.io/badge/questions-2786-blue) ![chapters](https://img.shields.io/badge/chapters-14-orange) ![subsections](https://img.shields.io/badge/subsections-134-green) ![updated](https://img.shields.io/badge/updated-2026--12--21-purple)
 
 <font color="purple"><b>📕 Beautiful PDF Edition</b></font>
 
-> **2,776 LLM interview questions across 14 chapters. Click a subsection below to open its Q&A file.**
+> **2,786 LLM interview questions across 14 chapters. Click a subsection below to open its Q&A file.**
 
 > 
 
@@ -52,7 +52,7 @@ Can't join the group? Add me on WeChat:
 
 ---
 
-## 📖 English Interview Questions (2,776 Questions · Click a Subsection for Q&A)
+## 📖 English Interview Questions (2,786 Questions · Click a Subsection for Q&A)
 
 ### 📊 Chapter Overview
 
@@ -71,7 +71,7 @@ Can't join the group? Add me on WeChat:
 | [Ch. 11](#en-chapter-11) | Cutting-Edge Topics and Comprehensive Design | 200 | 13 |
 | [Ch. 12](#en-chapter-12) | Multimodal Large Models | 177 | 11 |
 | [Ch. 13](#en-chapter-13) | Embedding Model Training | 222 | 8 |
-| [Ch. 14](#en-chapter-14) | Community & Practical Interview Selection | 110 | 11 |
+| [Ch. 14](#en-chapter-14) | Community & Practical Interview Selection | 120 | 12 |
 
 ### English Table of Contents
 
@@ -88,7 +88,7 @@ Can't join the group? Add me on WeChat:
 - [**Chapter 11: Cutting-Edge Topics and Comprehensive Design** (200 questions · 13 subsections)](#en-chapter-11)
 - [**Chapter 12: Multimodal Large Models** (177 questions · 11 subsections)](#en-chapter-12)
 - [**Chapter 13: Embedding Model Training** (222 questions · 8 subsections)](#en-chapter-13)
-- [**Chapter 14: Community & Practical Interview Selection** (110 questions · 11 subsections)](#en-chapter-14)
+- [**Chapter 14: Community & Practical Interview Selection** (120 questions · 12 subsections)](#en-chapter-14)
 
 ---
 
@@ -279,7 +279,7 @@ Can't join the group? Add me on WeChat:
 
 [⬆️ Back to Top](#english-table-of-contents)
 
-<h2 id="en-chapter-14">Chapter 14: Community & Practical Interview Selection (110 questions)</h2>
+<h2 id="en-chapter-14">Chapter 14: Community & Practical Interview Selection (120 questions)</h2>
 
 - 🔲 [14.1 Mixed Practical Questions (10 questions)](./answers_en/chapter14_1.md)
 - 🔲 [14.2 Mixed Practical Questions 2026-12-10 (10 questions)](./answers_en/chapter14_2.md)
@@ -292,5 +292,6 @@ Can't join the group? Add me on WeChat:
 - 🔲 [14.9 Mixed Practical Questions 2026-12-18 (10 questions)](./answers_en/chapter14_9.md)
 - 🔲 [14.10 Mixed Practical Questions 2026-12-19 (10 questions)](./answers_en/chapter14_10.md)
 - 🔲 [14.11 Mixed Practical Questions 2026-12-20 (10 questions)](./answers_en/chapter14_11.md)
+- 🔲 [14.12 Mixed Practical Questions 2026-12-21 (10 questions)](./answers_en/chapter14_12.md)
 
 [⬆️ Back to Top](#english-table-of-contents)
