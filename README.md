@@ -1,12 +1,12 @@
 # 🤖 大模型（LLM）面试题库 · LLM Interview Question Bank
 
-![questions](https://img.shields.io/badge/questions-5627-blue) [![English](https://img.shields.io/badge/English-2816_Questions-green)](./README_EN.md) ![chapters](https://img.shields.io/badge/chapters-14-orange) ![updated](https://img.shields.io/badge/updated-2026--12--24-purple)
+![questions](https://img.shields.io/badge/questions-5647-blue) [![English](https://img.shields.io/badge/English-2826_Questions-green)](./README_EN.md) ![chapters](https://img.shields.io/badge/chapters-14-orange) ![updated](https://img.shields.io/badge/updated-2026--12--25-purple)
 
 <font color="purple"><b>📕 精美题库 PDF 版本</b></font>
 
 > 🌐 **English Version**: [README_EN.md](./README_EN.md)
 
-> **收录 14 个核心领域共 5,627 道面试题。目录式导航：点击子章节进入 `answers_zh/` 中对应的文件查看题目与参考答案。**
+> **收录 14 个核心领域共 5,647 道面试题。目录式导航：点击子章节进入 `answers_zh/` 中对应的文件查看题目与参考答案。**
 
 
 
@@ -56,7 +56,7 @@
 ---
 
 
-## 大模型面试题库（共 2,811 题 · 点击子章节查看题目与答案）
+## 大模型面试题库（共 2,821 题 · 点击子章节查看题目与答案）
 
 ### 📊 章节概览
 
@@ -75,7 +75,7 @@
 | [第 11 章](#zh-chapter-11) | 前沿话题与综合设计 | 200 | 13 |
 | [第 12 章](#zh-chapter-12) | 多模态大模型 | 177 | 11 |
 | [第 13 章](#zh-chapter-13) | 嵌入模型训练 | 222 | 8 |
-| [第 14 章](#zh-chapter-14) | 社区面经与实战精选 | 150 | 15 |
+| [第 14 章](#zh-chapter-14) | 社区面经与实战精选 | 160 | 16 |
 
 ### 中文目录导航 (Table of Contents)
 
@@ -92,7 +92,7 @@
 - [**第 11 章：前沿话题与综合设计**（200 题 · 13 小节）](#zh-chapter-11)
 - [**第 12 章：多模态大模型**（177 题 · 11 小节）](#zh-chapter-12)
 - [**第 13 章：嵌入模型训练**（222 题 · 8 小节）](#zh-chapter-13)
-- [**第 14 章：社区面经与实战精选**（150 题 · 15 小节）](#zh-chapter-14)
+- [**第 14 章：社区面经与实战精选**（160 题 · 16 小节）](#zh-chapter-14)
 
 ---
 
@@ -283,7 +283,7 @@
 
 [⬆️ 返回顶部](#中文目录导航-table-of-contents)
 
-<h2 id="zh-chapter-14">第 14 章：社区面经与实战精选（150 题）</h2>
+<h2 id="zh-chapter-14">第 14 章：社区面经与实战精选（160 题）</h2>
 
 - 🔲 [14.1 综合实战精选（10 题）](./answers_zh/chapter14_1.md)
 - 🔲 [14.2 综合实战精选 2026-12-10（10 题）](./answers_zh/chapter14_2.md)
@@ -300,6 +300,7 @@
 - 🔲 [14.13 综合实战精选 2026-12-22（10 题）](./answers_zh/chapter14_13.md)
 - 🔲 [14.14 综合实战精选 2026-12-23（10 题）](./answers_zh/chapter14_14.md)
 - 🔲 [14.15 综合实战精选 2026-12-24（10 题）](./answers_zh/chapter14_15.md)
+- 🔲 [14.16 综合实战精选 2026-12-25（10 题）](./answers_zh/chapter14_16.md)
 
 [⬆️ 返回顶部](#中文目录导航-table-of-contents)
 
